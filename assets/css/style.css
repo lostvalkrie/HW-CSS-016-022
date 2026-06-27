@@ -1,11 +1,12 @@
-body {
+* {
   box-sizing: border-box;
+}
+body {
   text-align: center;
   margin: 0;
   font-size: 1.1em;
   font-family: Arial, Helvetica, sans-serif;
   line-height: 1.5;
-  display: block;
 }
 header {
   padding-top: 100px;
@@ -20,10 +21,6 @@ header {
   max-width: 850px;
   margin: 0 auto;
   padding: 0 20px;
-}
-.header-p {
-  max-width: 850px;
-  margin: 0 auto;
 }
 
 .readmore-btn {
@@ -60,13 +57,13 @@ header {
   display: inline-block;
   width: calc(100% / 3 - 30px);
   font-size: 1.1rem;
-  margin: 0 10px 0;
+  margin: 0 10px;
   background: white;
   vertical-align: top;
 }
 
 .more-info-child h3 {
-  padding: 20px 0 20px;
+  padding: 20px 0;
 }
 
 .more-info-child p {
@@ -101,7 +98,7 @@ header {
 
 .section-about-contacts article {
   font-size: 1.1rem;
-  width: calc(50% - 60px);
+  width: 50%;
   display: inline-block;
   vertical-align: top;
   min-height: 220px;
@@ -125,4 +122,24 @@ header {
 .email {
   text-decoration: none;
   color: inherit;
+}
+
+footer {
+  background: black;
+  font-size: 0;
+}
+footer p {
+  display: inline-block;
+  color: white;
+  margin: 2rem 0 2rem;
+  width: 50%;
+  font-size: 1.1rem;
+}
+
+.traversy-link {
+  text-decoration: none;
+}
+
+.traversy-link:visited {
+  color: #0000ee;
 }
