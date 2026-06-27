@@ -43,3 +43,12 @@ header {
     background: white;
   }
 }
+
+.section-1 {
+  padding: 20px 100px;
+}
+.sec-1-child {
+  column-count: 2;
+  column-width: 300px;
+  column-gap: 50px;
+}
