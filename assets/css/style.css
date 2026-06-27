@@ -52,3 +52,45 @@ header {
   column-width: 300px;
   column-gap: 50px;
 }
+
+.section-more-info {
+  background: #333;
+  font-size: 0px;
+  padding: 30px 40px;
+}
+
+.more-info-child {
+  display: inline-block;
+  width: calc(100% / 3 - 60px);
+  font-size: 1.1rem;
+  margin: 0 20px 0;
+  background: white;
+  vertical-align: top;
+}
+
+.more-info-child h3 {
+  padding: 20px 0 20px;
+}
+
+.more-info-child p {
+  padding: 0 0 20px;
+}
+.more-info-img {
+  object-fit: cover;
+  object-position: center;
+  max-width: 100%;
+  display: block;
+}
+
+.section-digital-needs {
+  margin: 30px;
+}
+
+.section-digital-needs h2 {
+  padding-top: 20px;
+}
+.section-digital-needs p {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 20px 0 20px;
+}
