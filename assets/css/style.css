@@ -17,6 +17,12 @@ header {
   color: white;
   text-align: center;
 }
+
+footer {
+  background: black;
+  font-size: 0;
+  overflow: hidden;
+}
 .content-wrap {
   max-width: 850px;
   margin: 0 auto;
@@ -31,29 +37,29 @@ header {
   color: inherit;
   display: inline-block;
   margin: 0.5em 0;
-
-  &:hover {
-    color: black;
-    background: white;
-  }
 }
 
-.section-1 {
+.readmore-btn:hover {
+  color: black;
+  background: white;
+}
+
+.services-intro {
   padding: 20px 100px;
 }
-.sec-1-child {
+.services-text {
   column-count: 2;
   column-width: 300px;
   column-gap: 50px;
 }
 
-.section-more-info {
+.features {
   background: #333;
   font-size: 0px;
   padding: 30px 40px;
 }
 
-.more-info-child {
+.feature-card {
   display: inline-block;
   width: calc(100% / 3 - 30px);
   font-size: 1.1rem;
@@ -62,11 +68,11 @@ header {
   vertical-align: top;
 }
 
-.more-info-child h3 {
+.feature-card h3 {
   padding: 20px 0;
 }
 
-.more-info-child p {
+.feature-card p {
   padding: 0 20px 20px;
 }
 .more-info-img {
@@ -76,27 +82,26 @@ header {
   display: block;
 }
 
-.section-digital-needs {
+.digital-needs {
   margin: 30px;
 }
 
-.section-digital-needs h2 {
+.digital-needs h2 {
   padding-top: 20px;
 }
-.section-digital-needs p {
+.digital-needs p {
   max-width: 880px;
   margin: 0 auto;
   padding: 20px 0 20px;
 }
 
-.section-about-contacts {
+.about-contacts {
   font-size: 0;
   overflow: hidden;
   color: white;
-  padding-bottom: 30px;
 }
 
-.section-about-contacts article {
+.about-contacts article {
   font-size: 1.1rem;
   width: 50%;
   display: inline-block;
@@ -106,7 +111,7 @@ header {
   margin-bottom: -9999px;
 }
 
-.section-about-contacts h2 {
+.about-contacts h2 {
   padding-top: 20px;
 }
 .contact-us {
@@ -124,11 +129,7 @@ header {
   color: inherit;
 }
 
-footer {
-  background: black;
-  font-size: 0;
-}
-footer p {
+.footer-text {
   display: inline-block;
   color: white;
   margin: 2rem 0 2rem;
@@ -142,4 +143,34 @@ footer p {
 
 .traversy-link:visited {
   color: #0000ee;
+}
+
+@media (max-width: 768px) {
+  .services-text {
+    column-count: 1;
+  }
+
+  .feature-card {
+    display: block;
+    width: 100%;
+    margin: 0 0 30px 0;
+  }
+
+  .feature-card:last-child {
+    margin-bottom: 0;
+  }
+
+  .about-contacts article {
+    display: block;
+    width: 100%;
+    padding-bottom: 30px;
+    margin-bottom: 0;
+    min-height: auto;
+  }
+
+  .footer-text {
+    display: block;
+    width: 100%;
+    margin: 15px 0;
+  }
 }
