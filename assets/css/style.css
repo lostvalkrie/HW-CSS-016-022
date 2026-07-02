@@ -45,7 +45,7 @@ footer {
 }
 
 .services-intro {
-  padding: 20px 100px;
+  padding: 20px 80px;
 }
 .services-text {
   column-count: 2;
@@ -56,7 +56,7 @@ footer {
 .features {
   background: #333;
   font-size: 0px;
-  padding: 30px 40px;
+  padding: 30px 20px;
 }
 
 .feature-card {
