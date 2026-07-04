@@ -2,6 +2,7 @@
   box-sizing: border-box;
   --dark-color: #333;
   --light-color: #fff;
+  --blue-color: #2690d4;
   --wrap-content-size: 880px;
 }
 
@@ -9,6 +10,8 @@ body {
   font-family: Arial, Helvetica, sans-serif;
   font-size: 1.1em;
   line-height: 1.5;
+  text-align: center;
+  background: var(--light-color);
 }
 
 a {
@@ -25,7 +28,6 @@ a {
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  text-align: center;
   color: var(--light-color);
 }
 
@@ -40,6 +42,10 @@ h1 {
   font-weight: 700;
 }
 
+h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
 .header-text {
   padding: 1.1em 0;
 }
@@ -54,4 +60,127 @@ h1 {
 .readmore-btn:hover {
   color: var(--dark-color);
   background: var(--light-color);
+}
+
+.services-intro {
+  padding: 0 100px 60px;
+  color: var(--dark-color);
+}
+
+.services-title {
+  padding: 1.5rem 0;
+}
+
+.services-text {
+  column-count: 2;
+  column-width: 320px;
+  column-gap: 50px;
+}
+
+.features {
+  background: var(--dark-color);
+  padding: 3rem 1.5rem;
+}
+
+.features > .content-wrap {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: stretch;
+}
+
+.feature-card {
+  background: var(--light-color);
+  color: var(--dark-color);
+}
+
+.more-info-img {
+  object-fit: cover;
+  object-position: center;
+  width: 100%;
+  display: block;
+  max-height: 200px;
+}
+
+.feature-header {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--dark-color);
+  padding: 3rem 2.5rem;
+}
+
+.feature-text {
+  padding: 0 1.5rem 3rem;
+  margin-bottom: auto;
+}
+
+.digital-needs {
+  color: var(--dark-color);
+  display: flex;
+  flex-direction: row;
+  padding: 2rem;
+}
+
+.needs-header {
+  padding: 2.5rem 1rem;
+}
+
+.about-contacts {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: stretch;
+  color: var(--light-color);
+}
+
+.contact-us {
+  width: 50%;
+  background: var(--blue-color);
+  padding: 20px 30px;
+}
+
+.about-us {
+  width: 50%;
+  background: var(--dark-color);
+  padding: 20px 30px;
+}
+
+.about-header {
+  margin: 2.5rem 1rem;
+}
+
+.about-text {
+  padding: 0 0.5rem 2rem;
+}
+
+.main-footer {
+  background: #000;
+}
+
+.main-footer > .content-wrap {
+  display: flex;
+  justify-content: space-evenly;
+  color: var(--light-color);
+  padding: 2rem 0;
+}
+
+.traversy-link {
+  color: var(--blue-color);
+}
+
+@media (max-width: 768px) {
+  .services-text {
+    column-count: 1;
+  }
+
+  .features > .content-wrap,
+  .about-contacts {
+    flex-direction: column;
+  }
+
+  .contact-us,
+  .about-us {
+    width: 100%;
+  }
 }
