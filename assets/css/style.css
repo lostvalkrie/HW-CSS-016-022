@@ -46,6 +46,12 @@ h2 {
   font-size: 1.5rem;
   font-weight: 700;
 }
+
+h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
 .header-text {
   padding: 1.1em 0;
 }
@@ -63,7 +69,7 @@ h2 {
 }
 
 .services-intro {
-  padding: 0 100px 60px;
+  padding: 0 6.5rem 4rem;
   color: var(--dark-color);
 }
 
@@ -104,8 +110,6 @@ h2 {
 }
 
 .feature-header {
-  font-size: 1.2rem;
-  font-weight: 700;
   color: var(--dark-color);
   padding: 3rem 2.5rem;
 }
@@ -135,13 +139,13 @@ h2 {
 }
 
 .contact-us {
-  width: 50%;
+  flex: 1;
   background: var(--blue-color);
   padding: 20px 30px;
 }
 
 .about-us {
-  width: 50%;
+  flex: 1;
   background: var(--dark-color);
   padding: 20px 30px;
 }
@@ -170,6 +174,10 @@ h2 {
 }
 
 @media (max-width: 768px) {
+  .services-intro {
+    padding: 0 20px 40px;
+  }
+
   .services-text {
     column-count: 1;
   }
@@ -182,5 +190,10 @@ h2 {
   .contact-us,
   .about-us {
     width: 100%;
+  }
+
+  .main-footer > .content-wrap {
+    flex-direction: column;
+    gap: 15px;
   }
 }
