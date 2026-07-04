@@ -1,0 +1,57 @@
+* {
+  box-sizing: border-box;
+  --dark-color: #333;
+  --light-color: #fff;
+  --wrap-content-size: 880px;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.1em;
+  line-height: 1.5;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.main-header {
+  background: url(https://viktoriia-fcodetc.github.io/grid-responsive-hw/imgs/bg.png)
+    #333 center no-repeat;
+  background-size: cover;
+  min-height: 450px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: var(--light-color);
+}
+
+.content-wrap {
+  max-width: var(--wrap-content-size);
+  margin: 0 auto;
+  width: 100%;
+}
+
+h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+}
+
+.header-text {
+  padding: 1.1em 0;
+}
+
+.readmore-btn {
+  display: inline-block;
+  padding: 1em 2em;
+  border: 1px solid #666;
+  color: var(--light-color);
+  background: var(--dark-color);
+}
+.readmore-btn:hover {
+  color: var(--dark-color);
+  background: var(--light-color);
+}
