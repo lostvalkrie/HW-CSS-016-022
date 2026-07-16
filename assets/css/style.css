@@ -35,6 +35,7 @@ a {
   max-width: var(--wrap-content-size);
   margin: 0 auto;
   width: 100%;
+  padding: 0 20px;
 }
 
 h1 {
@@ -85,10 +86,10 @@ h3 {
 
 .features {
   background: var(--dark-color);
-  padding: 3rem 1.5rem;
+  padding: 3rem 0;
 }
 
-.features > .content-wrap {
+.features-wrap {
   display: flex;
   flex-direction: row;
   justify-content: space-between;
@@ -123,7 +124,7 @@ h3 {
   color: var(--dark-color);
   display: flex;
   flex-direction: row;
-  padding: 2rem;
+  padding: 2rem 0;
 }
 
 .needs-header {
@@ -162,7 +163,7 @@ h3 {
   background: #000;
 }
 
-.main-footer > .content-wrap {
+.footer-wrap {
   display: flex;
   justify-content: space-evenly;
   color: var(--light-color);
@@ -175,14 +176,14 @@ h3 {
 
 @media (max-width: 768px) {
   .services-intro {
-    padding: 0 20px 40px;
+    padding-bottom: 40px;
   }
 
   .services-text {
     column-count: 1;
   }
 
-  .features > .content-wrap,
+  .features-wrap,
   .about-contacts {
     flex-direction: column;
   }
@@ -192,7 +193,7 @@ h3 {
     width: 100%;
   }
 
-  .main-footer > .content-wrap {
+  .footer-wrap {
     flex-direction: column;
     gap: 15px;
   }
