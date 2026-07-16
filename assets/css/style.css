@@ -1,5 +1,8 @@
 * {
   box-sizing: border-box;
+}
+
+:root {
   --dark-color: #333;
   --light-color: #fff;
   --blue-color: #2690d4;
